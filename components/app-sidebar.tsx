@@ -75,6 +75,11 @@ export function AppSidebar({ user, ...props }: AppSidebarProps) {
         url: "/admin/transactions/pending",
         icon: IconReport,
       },
+            {
+        name: t('admin.allTxns'),
+        url: "/admin/transactions",
+        icon: IconReport,
+      },
       {
         name: t('admin.transfers'),
         url: "/admin/transfers",
