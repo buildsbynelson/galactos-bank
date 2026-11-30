@@ -1,4 +1,4 @@
-{
+{to
   "TransactionsList": {
     "title": "Transactions",
     "description": "View and manage your transaction history",
@@ -37,6 +37,7 @@
       "withdrawals": "Withdrawals",
       "deposits": "Deposits",
       "pendingTxns": "Pending Txns",
+      "allTxns": "All Transactions",
       "transfers": "Transfers",
       "pendingLoans": "Pending Loans"
     },
