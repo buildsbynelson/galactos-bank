@@ -37,6 +37,7 @@
       "withdrawals": "Retraits",
       "deposits": "Dépôts",
       "pendingTxns": "Txns en Attente",
+      "allTxns": "Toutes les Transactions",
       "transfers": "Transferts",
       "pendingLoans": "Prêts en Attente"
     },
