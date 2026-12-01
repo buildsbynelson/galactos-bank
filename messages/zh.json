@@ -37,6 +37,7 @@
       "withdrawals": "取款",
       "deposits": "存款",
       "pendingTxns": "待处理交易",
+      "allTxns": "所有交易",
       "transfers": "转账",
       "pendingLoans": "待处理贷款"
     },
