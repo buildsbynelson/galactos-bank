@@ -37,6 +37,7 @@
       "withdrawals": "निकासी",
       "deposits": "जमा",
       "pendingTxns": "लंबित लेनदेन",
+      "allTxns": "सभी लेनदेन",
       "transfers": "स्थानांतरण",
       "pendingLoans": "लंबित ऋण"
     },

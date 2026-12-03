@@ -37,6 +37,7 @@
       "withdrawals": "Withdrawals",
       "deposits": "Deposits",
       "pendingTxns": "Pending Txns",
+      "allTxns": "All Transactions",
       "transfers": "Transfers",
       "pendingLoans": "Pending Loans"
     },

@@ -37,6 +37,7 @@
       "withdrawals": "السحوبات",
       "deposits": "الإيداعات",
       "pendingTxns": "المعاملات المعلقة",
+      "allTxns": "جميع المعاملات",
       "transfers": "التحويلات",
       "pendingLoans": "القروض المعلقة"
     },
